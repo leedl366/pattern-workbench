@@ -1,0 +1,37 @@
+{
+  "repo": "leedl366/pattern-workbench",
+  "branch": "arena/3cd75fee-pattern-workbench",
+
+  "github_token": "",
+  "github_token_file": "",
+  "github_token_cmd": "",
+
+  "bridge_token_file": "C:\\arena-local-bridge-data\\auth-token.txt",
+  "bridge_token": "",
+
+  "interval_ms": 3000,
+
+  "writable_roots": [
+    "F:\\Obsidian知识库",
+    "C:\\Users\\Administrator\\WorkBuddy"
+  ],
+  "readonly_roots": [
+    "C:\\Users\\Administrator\\Desktop",
+    "C:\\Users\\Administrator\\Downloads",
+    "C:\\Users\\Administrator\\Documents",
+    "C:\\Users\\Administrator\\ego",
+    "C:\\Users\\Administrator\\.workbuddy",
+    "F:\\WorkBuddy"
+  ],
+  "deny_patterns": [
+    ".ssh",
+    "id_rsa",
+    "id_ed25519",
+    "id_ecdsa",
+    "auth-token",
+    "bridge_key",
+    ".git-credentials",
+    ".netrc",
+    ".pem"
+  ]
+}

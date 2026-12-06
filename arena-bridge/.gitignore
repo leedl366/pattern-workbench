@@ -1,0 +1,6 @@
+config.json
+state.json
+state.json.tmp
+.token
+inbox/
+outbox/
